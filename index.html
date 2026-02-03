@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đèn Kéo Quân - Trang chủ</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/lantern.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Đèn Kéo Quân</a>
+            <div class="nav-links">
+                <a href="index.html"><i class="fas fa-home"></i> Trang chủ</a>
+                <a href="#about"><i class="fas fa-info-circle"></i> Giới thiệu</a>
+                <a href="#lantern"><i class="fas fa-star"></i> Đèn kéo quân</a>
+                <a href="about.html"><i class="fas fa-user"></i> Về tôi</a>
+                <a href="contact.html"><i class="fas fa-envelope"></i> Liên hệ</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header>
+        <div class="header-content">
+            <h1>Đèn Kéo Quân Việt Nam</h1>
+            <p>Khám phá vẻ đẹp văn hóa truyền thống qua mô hình đèn kéo quân 3D</p>
+            <a href="#lantern" class="btn">Khám phá ngay</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- About Section -->
+        <section id="about" class="section">
+            <h2>Giới thiệu về Đèn Kéo Quân</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Đèn kéo quân là một loại đèn trung thu truyền thống của Việt Nam, có cấu trúc đa diện với các
+                        hình vẽ xung quanh.</p>
+                    <p>Khi đèn được thắp sáng, luồng khí nóng bốc lên làm quay phần bên trong, tạo hiệu ứng các hình ảnh
+                        chuyển động liên tục.</p>
+                    <p>Ứng dụng này mô phỏng đèn kéo quân với 6 mặt, mỗi mặt hiển thị một hình ảnh văn hóa Việt Nam khác
+                        nhau.</p>
+                </div>
+                <div class="about-image">
+                    <img src="images/traditional-lantern.jpg" alt="Đèn kéo quân truyền thống">
+                </div>
+            </div>
+        </section>
+
+        <!-- Lantern Section -->
+        <section id="lantern" class="section lantern-section">
+            <h2>Đèn Kéo Quân 3D</h2>
+            <p class="section-subtitle">Di chuột vào đèn để dừng quay, di ra để tiếp tục quay</p>
+
+            <div class="lantern-controls">
+                <button id="speedUp" class="control-btn"><i class="fas fa-fast-forward"></i> Nhanh hơn</button>
+                <button id="speedDown" class="control-btn"><i class="fas fa-slow-motion"></i> Chậm lại</button>
+                <button id="reverseBtn" class="control-btn"><i class="fas fa-retweet"></i> Đảo chiều</button>
+                <button id="pauseBtn" class="control-btn"><i class="fas fa-pause"></i> Tạm dừng</button>
+                <button id="playBtn" class="control-btn"><i class="fas fa-play"></i> Tiếp tục</button>
+            </div>
+
+            <!-- Lantern Container -->
+            <div class="lantern-container">
+                <div id="lantern" class="lantern">
+                    <!-- 6 faces of the lantern -->
+                    <div class="face front">
+                        <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="Phong cảnh Việt Nam">
+                        <div class="face-label">Phong cảnh Việt Nam</div>
+                    </div>
+                    <div class="face back">
+                        <img src="https://images.unsplash.com/photo-1534008757030-27299c4371b6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="Chùa Một Cột">
+                        <div class="face-label">Chùa Một Cột</div>
+                    </div>
+                    <div class="face right">
+                        <img src="https://images.unsplash.com/photo-1523059623039-a9ed027e7fad?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="Áo dài Việt Nam">
+                        <div class="face-label">Áo dài Việt Nam</div>
+                    </div>
+                    <div class="face left">
+                        <img src="https://images.unsplash.com/photo-1565967760279-4b6c7296d9b4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="Nón lá Việt Nam">
+                        <div class="face-label">Nón lá Việt Nam</div>
+                    </div>
+                    <div class="face top">
+                        <img src="https://images.unsplash.com/photo-1578426881343-074d49d9c0c7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="Trung thu truyền thống">
+                        <div class="face-label">Trung thu truyền thống</div>
+                    </div>
+                    <div class="face bottom">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="Ẩm thực Việt">
+                        <div class="face-label">Ẩm thực Việt</div>
+                    </div>
+                </div>
+
+                <div class="lantern-base"></div>
+                <div class="lantern-string"></div>
+            </div>
+
+            <div class="lantern-info">
+                <div class="info-box">
+                    <h3><i class="fas fa-lightbulb"></i> Hướng dẫn sử dụng</h3>
+                    <ul>
+                        <li>Di chuột vào đèn để dừng quay và xem kỹ từng hình ảnh</li>
+                        <li>Di chuột ra để đèn tiếp tục quay</li>
+                        <li>Sử dụng các nút điều khiển để thay đổi tốc độ và chiều quay</li>
+                        <li>Nhấn vào hình ảnh để phóng to</li>
+                    </ul>
+                </div>
+
+                <div class="info-box">
+                    <h3><i class="fas fa-cogs"></i> Thông số kỹ thuật</h3>
+                    <div class="stats">
+                        <div class="stat">
+                            <span class="stat-label">Tốc độ hiện tại:</span>
+                            <span id="speedValue" class="stat-value">5</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Chiều quay:</span>
+                            <span id="directionValue" class="stat-value">Theo chiều kim đồng hồ</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Trạng thái:</span>
+                            <span id="statusValue" class="stat-value">Đang quay</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="section">
+            <h2>Hình ảnh văn hóa Việt Nam</h2>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1523059623039-a9ed027e7fad?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+                        alt="Áo dài">
+                    <p>Áo dài truyền thống</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1565967760279-4b6c7296d9b4?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+                        alt="Nón lá">
+                    <p>Nón lá Việt Nam</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1534008757030-27299c4371b6?ixlib=rb-4.0.3&auto=format&fit=crop&w-300&q=80"
+                        alt="Chùa">
+                    <p>Kiến trúc chùa chiền</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+                        alt="Ẩm thực">
+                    <p>Ẩm thực phong phú</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Đèn Kéo Quân</h3>
+                <p>Bảo tồn và phát huy văn hóa truyền thống Việt Nam</p>
+            </div>
+            <div class="footer-section">
+                <h3>Liên kết</h3>
+                <a href="index.html">Trang chủ</a>
+                <a href="about.html">Về tôi</a>
+                <a href="contact.html">Liên hệ</a>
+            </div>
+            <div class="footer-section">
+                <h3>Kết nối</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 Đèn Kéo Quân. Tất cả các quyền được bảo lưu.</p>
+        </div>
+    </footer>
+
+    <!-- Modal for enlarged image -->
+    <div id="imageModal" class="modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="modalImage">
+        <div id="modalCaption"></div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+    <script src="js/lantern.js"></script>
+</body>
+
+</html>
